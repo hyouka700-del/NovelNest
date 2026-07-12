@@ -11,15 +11,19 @@ function LandingPage() {
       </header>
 
       <main className="cards">
-        <div className="card read-card">
-          <div className="emoji">📖</div>
-          <h2>READ</h2>
-        </div>
+        <Link to="/reader" className="card-link">
+          <div className="card read-card">
+           <div className="emoji">📖</div>
+             <h2>READ</h2>
+          </div>
+        </Link>
 
-        <div className="card write-card">
-          <div className="emoji">✍️</div>
-          <h2>WRITE</h2>
-        </div>
+        <Link to="/writer" className="card-link">
+          <div className="card write-card">
+             <div className="emoji">✍️</div>
+               <h2>WRITE</h2>
+          </div>
+        </Link>
       </main>
     </div>
   );
