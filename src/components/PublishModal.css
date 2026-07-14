@@ -1,0 +1,225 @@
+.modal-overlay{
+
+    position:fixed;
+
+    inset:0;
+
+    background:rgba(0,0,0,.65);
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    z-index:999;
+
+    animation:fade .25s ease;
+
+}
+
+.publish-modal{
+
+    width:480px;
+
+    max-width:90%;
+
+    background:#111827;
+
+    color:white;
+
+    border-radius:18px;
+
+    border:1px solid #1e293b;
+
+    padding:35px;
+
+    position:relative;
+
+    animation:popup .25s ease;
+
+}
+
+@keyframes popup{
+
+    from{
+
+        transform:scale(.9);
+
+        opacity:0;
+
+    }
+
+    to{
+
+        transform:scale(1);
+
+        opacity:1;
+
+    }
+
+}
+
+.modal-close{
+
+    position:absolute;
+
+    top:18px;
+
+    right:18px;
+
+    width:36px;
+
+    height:36px;
+
+    border:none;
+
+    border-radius:50%;
+
+    background:#1e293b;
+
+    color:white;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    cursor:pointer;
+
+    transition:.25s;
+
+}
+
+.modal-close:hover{
+
+    background:#ef4444;
+
+}
+
+.warning-circle{
+
+    width:90px;
+
+    height:90px;
+
+    margin:auto;
+
+    margin-bottom:20px;
+
+    border-radius:50%;
+
+    background:rgba(245,158,11,.15);
+
+    color:#f59e0b;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+}
+
+.publish-modal h2{
+
+    text-align:center;
+
+    font-size:30px;
+
+    margin-bottom:10px;
+
+}
+
+.subtitle{
+
+    text-align:center;
+
+    color:#94a3b8;
+
+    margin-bottom:25px;
+
+}
+
+.rules{
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:14px;
+
+    background:#0f172a;
+
+    border-radius:12px;
+
+    padding:20px;
+
+    color:#cbd5e1;
+
+}
+
+.modal-actions{
+
+    display:flex;
+
+    justify-content:flex-end;
+
+    gap:15px;
+
+    margin-top:30px;
+
+}
+
+.cancel-btn{
+
+    padding:12px 20px;
+
+    border:none;
+
+    background:#374151;
+
+    color:white;
+
+    border-radius:10px;
+
+    cursor:pointer;
+
+}
+
+.cancel-btn:hover{
+
+    background:#4b5563;
+
+}
+
+.confirm-btn{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:8px;
+
+    padding:12px 22px;
+
+    border:none;
+
+    background:#10b981;
+
+    color:white;
+
+    border-radius:10px;
+
+    cursor:pointer;
+
+    transition:.25s;
+
+}
+
+.confirm-btn:hover{
+
+    background:#059669;
+
+}
