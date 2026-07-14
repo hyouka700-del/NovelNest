@@ -1,0 +1,59 @@
+.dashboard {
+    display: flex;
+    height: 100vh;
+    background: #111827;
+}
+
+.dashboard-content {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    background: #181c2b;
+}
+
+.empty-state {
+    text-align: center;
+    max-width: 600px;
+}
+
+.empty-state h1 {
+    font-size: 40px;
+    margin-bottom: 20px;
+}
+
+.empty-state p {
+    color: #b5b5b5;
+    font-size: 18px;
+    line-height: 1.6;
+}
+
+.start-writing-btn {
+    margin-top: 30px;
+    background: #6c63ff;
+    border: none;
+    color: white;
+    padding: 15px 30px;
+    border-radius: 12px;
+    cursor: pointer;
+    font-size: 17px;
+    transition: 0.3s;
+}
+
+.start-writing-btn:hover {
+    background: #5548ff;
+}
+
+.story-placeholder {
+    text-align: center;
+}
+
+.story-placeholder h2 {
+    font-size: 38px;
+}
+
+.story-placeholder p {
+    color: #b5b5b5;
+    margin-top: 20px;
+}
